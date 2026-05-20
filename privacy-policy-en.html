@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jangjin Yopyeon — Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1B1614; background: #F2EAD8; line-height: 1.75; }
+    h1 { font-size: 24px; border-bottom: 2px solid #B33A2A; padding-bottom: 8px; }
+    h2 { font-size: 17px; margin-top: 28px; color: #B33A2A; }
+    p, li { font-size: 15px; }
+    .meta { color: #6B4A2B; font-size: 13px; margin-bottom: 28px; letter-spacing: 1.5px; }
+    a { color: #B33A2A; }
+    table { border-collapse: collapse; margin-top: 8px; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #C9C0B4; padding: 8px 12px; text-align: left; vertical-align: top; }
+    th { background: #E5D9BD; }
+    .notice { background: #FFF6E6; border-left: 4px solid #B33A2A; padding: 12px 14px; margin: 16px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Jangjin Yopyeon Privacy Policy</h1>
+  <p class="meta">Last updated: 2026-05-20 · Effective: 2026-05-20</p>
+
+  <p>Hasegi Inc. ("we") values your privacy and complies with the Personal Information Protection Act of the Republic of Korea and relevant laws. This policy applies to the mobile application "Jangjin Yopyeon" (Korean title: 장진요편 / 藏珍要編, the "Service").</p>
+
+  <div class="notice"><strong>Nature of Service.</strong> This Service is a digital academic / clinical reference for the 1894 Korean medicine text "Jangjin Yopyeon" by Songgye (松溪). It does not replace medical diagnosis, prescription or treatment. Actual clinical decisions must be made by licensed Korean medicine doctors or physicians.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>The Service does not require sign-up, so we <strong>do not collect personally identifiable information such as name, email, or phone number.</strong> The following data may be processed automatically:</p>
+  <table>
+    <tr><th>Type</th><th>Details</th><th>Storage</th></tr>
+    <tr><td>Bookmarks / Notes</td><td>Bookmarked entry numbers and per-entry user notes</td><td>Local device (SharedPreferences)</td></tr>
+    <tr><td>Onboarding / Unlock state</td><td>Whether cinematic preface was viewed, IAP full-unlock flag</td><td>Local device (SharedPreferences)</td></tr>
+    <tr><td>Advertising identifier</td><td>AAID / IDFA and general ad metadata processed via Google AdMob</td><td>Google AdMob (external)</td></tr>
+    <tr><td>IAP receipt</td><td>Receipts issued by stores when full-unlock is purchased</td><td>Apple App Store / Google Play (external)</td></tr>
+    <tr><td>Network request logs</td><td>Standard HTTP requests during ad delivery</td><td>Google AdMob — not retained by us</td></tr>
+  </table>
+
+  <h2>2. Purposes</h2>
+  <ul>
+    <li>Preserve bookmarks and notes (locally on device)</li>
+    <li>Deliver and measure advertising (Google AdMob)</li>
+    <li>Process full-unlock IAP and grant entitlements (Apple/Google)</li>
+    <li>Improve service quality and statistical analysis</li>
+  </ul>
+
+  <h2>3. Advertising (Google AdMob)</h2>
+  <p>For free users, the Service may serve the following ad formats via Google AdMob:</p>
+  <ul>
+    <li>Banner ads (List, Search, Meridian, Bookmarks, Detail tabs — bottom)</li>
+    <li>Interstitial ads (after a configured number of tab transitions; suppressed for 5 seconds after any clinical action)</li>
+    <li>App-open ads (cold start and re-entry after 5+ minutes in background)</li>
+    <li>App-close ads (inside the exit dialog)</li>
+  </ul>
+  <p><strong>Ad-free zones:</strong> No ads are shown while the classical Chinese original is unfolded, during the 5 seconds immediately after prescription copy, while search input is focused, or during the cinematic preface. These rules are enforced in the app via the <code>ad_guard.dart</code> guard.</p>
+  <p>Google AdMob's data handling is described at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>. On iOS 14+, you may decline advertising-identifier use via the system App Tracking Transparency (ATT) prompt.</p>
+
+  <h2>4. In-App Purchases (IAP)</h2>
+  <p>The Service offers a one-time full-unlock product (<code>com.hasegi.jangjin.full_unlock_v1</code>). Purchasing it permanently activates the full 145 disease entries, 18 supplementary methods, bookmarks / notes / folders, and removes all advertising. Payment processing and receipts are handled by Apple App Store / Google Play. We do not collect or store payment-card data. Refunds follow each store's policy.</p>
+
+  <h2>5. Retention</h2>
+  <p>We do not retain personally identifiable information on our servers. Bookmarks, notes, onboarding flag and unlock flag stored locally are removed when the app is uninstalled. IAP purchase history is retained by the store and used for the "Restore previous purchases" action upon reinstall.</p>
+
+  <h2>6. Third-Party Sharing</h2>
+  <p>We do not share your information with third parties. Identifiers (AAID/IDFA) used for ad delivery are processed through Google AdMob and used solely for advertising purposes. Exceptions apply for legitimate requests by investigative authorities under the law.</p>
+
+  <h2>7. Your Rights</h2>
+  <ul>
+    <li>Reset the advertising identifier or opt out of tracking via system settings (iOS: Settings → Privacy → Tracking / Android: Settings → Google → Ads)</li>
+    <li>Delete all local data immediately by uninstalling the app</li>
+    <li>Request refunds via the respective store</li>
+    <li>For other rights, contact us using the address below</li>
+  </ul>
+
+  <h2>8. Children Under 14</h2>
+  <p>The Service is primarily intended for Korean medicine practitioners and students. It is available to children under 14, but since we do not collect identifiable personal information, no separate guardian consent process is implemented.</p>
+
+  <h2>9. Content Copyright</h2>
+  <p>The 1894 classical Chinese source text (based on the Hwanghaneuiseo-sajeonhoebon, 1940 transcription) is in the public domain. The modern Korean translation displayed in the Service was newly translated by us directly from the 1894 source and is our sole original work. The Service does <em>not</em> use the Korea Institute of Oriental Medicine (KIOM) translation, which is published separately under a CC BY-NC-ND 4.0 license at mediclassics.kr.</p>
+
+  <h2>10. Font License</h2>
+  <p>The Service embeds the RIDIBatang typeface (© RIDI Inc.), licensed for free commercial use without modification or redistribution.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>We may revise this Policy in response to legal or service changes; revisions take effect upon posting on this page.</p>
+
+  <h2>12. Contact</h2>
+  <p>Hasegi Inc.<br>
+  Email: <a href="mailto:hasegi.cs@gmail.com">hasegi.cs@gmail.com</a></p>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>장진요편 — 개인정보처리방침</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Pretendard", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1B1614; background: #F2EAD8; line-height: 1.75; }
+    h1 { font-size: 24px; border-bottom: 2px solid #B33A2A; padding-bottom: 8px; }
+    h2 { font-size: 17px; margin-top: 28px; color: #B33A2A; }
+    p, li { font-size: 15px; }
+    .meta { color: #6B4A2B; font-size: 13px; margin-bottom: 28px; letter-spacing: 1.5px; }
+    a { color: #B33A2A; }
+    table { border-collapse: collapse; margin-top: 8px; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #C9C0B4; padding: 8px 12px; text-align: left; vertical-align: top; }
+    th { background: #E5D9BD; }
+    .notice { background: #FFF6E6; border-left: 4px solid #B33A2A; padding: 12px 14px; margin: 16px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>장진요편 개인정보처리방침</h1>
+  <p class="meta">최종 개정일: 2026-05-20 · 시행일: 2026-05-20</p>
+
+  <p>Hasegi Inc.(이하 "회사")는 모바일 애플리케이션 "장진요편"(藏珍要編, 영문명 Jangjin Yopyeon, 이하 "서비스") 이용자의 개인정보를 중요시하며, 「개인정보 보호법」 및 관련 법령을 준수합니다.</p>
+
+  <div class="notice"><strong>서비스 성격 안내.</strong> 본 서비스는 1894년 송계(松溪) 저 『장진요편』의 학술·임상 참고용 디지털 레퍼런스입니다. 의료 진단·처방·치료 행위를 대신하지 않으며, 실제 진료는 면허를 보유한 한의사·의사의 판단에 따라야 합니다.</p>
+
+  <h2>1. 수집하는 개인정보 항목</h2>
+  <p>회사는 별도의 회원가입 절차 없이 서비스를 제공하므로 <strong>이름·이메일·전화번호 등 개인 식별정보를 수집하지 않습니다.</strong> 다음 정보가 자동으로 처리될 수 있습니다.</p>
+  <table>
+    <tr><th>항목</th><th>내용</th><th>저장 위치</th></tr>
+    <tr><td>북마크·메모</td><td>이용자가 북마크한 병증 번호, 항목별 개인 메모</td><td>이용자 기기 내부 (SharedPreferences)</td></tr>
+    <tr><td>온보딩·풀언락 상태</td><td>시네마틱 서문 1회 확인, IAP 풀언락 활성화 여부</td><td>이용자 기기 내부 (SharedPreferences)</td></tr>
+    <tr><td>광고 식별자</td><td>Google AdMob을 통해 광고 ID(AAID/IDFA), 일반 광고 메타데이터</td><td>Google AdMob (외부)</td></tr>
+    <tr><td>인앱결제 영수증</td><td>풀언락 IAP 구매 시 스토어가 발급하는 영수증</td><td>Apple App Store / Google Play (외부)</td></tr>
+    <tr><td>네트워크 요청 로그</td><td>광고 송출 시 발생하는 일반적인 HTTP 요청</td><td>Google AdMob — 회사는 별도로 저장하지 않음</td></tr>
+  </table>
+
+  <h2>2. 개인정보의 이용 목적</h2>
+  <ul>
+    <li>북마크·메모 기능 보존 (이용자 기기 내부 저장)</li>
+    <li>광고 송출 및 광고 효과 측정 (Google AdMob)</li>
+    <li>풀언락 IAP 결제 처리 및 권한 부여 (Apple/Google)</li>
+    <li>서비스 품질 개선 및 통계 분석</li>
+  </ul>
+
+  <h2>3. 광고 (Google AdMob)</h2>
+  <p>본 서비스는 무료 사용자에게 Google AdMob을 통해 다음 형식의 광고를 노출할 수 있습니다.</p>
+  <ul>
+    <li>배너 광고 (목록·검색·혈/별법·북마크·상세 화면 하단)</li>
+    <li>전면 광고 (탭 전환 일정 횟수 후, 의료 의사결정 직후 5초는 차단)</li>
+    <li>앱 오프닝 광고 (콜드 스타트 및 5분 이상 백그라운드 후 재진입)</li>
+    <li>앱 종료 광고 (종료 다이얼로그 내부)</li>
+  </ul>
+  <p><strong>광고 금지 영역:</strong> 원문(한문) 펼침 상태, 처방 복사 직후 5초, 검색 입력 중, 시네마틱 오프닝 중에는 어떤 광고도 표시되지 않도록 앱 내 가드 로직(<code>ad_guard.dart</code>)을 적용했습니다.</p>
+  <p>Google AdMob의 데이터 처리 방침은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a> 를 참조하시기 바랍니다. iOS 14 이상에서는 시스템의 앱 추적 투명성(ATT) 동의 절차에 따라 광고 ID 사용 여부를 선택하실 수 있습니다.</p>
+
+  <h2>4. 인앱결제 (IAP)</h2>
+  <p>본 서비스는 1회성 풀언락 상품(<code>com.hasegi.jangjin.full_unlock_v1</code>)을 제공합니다. 풀언락 구매 시 본문 145문 전체·별법 18문·북마크/메모/폴더 기능이 영구 활성화되고, 모든 광고가 제거됩니다. 결제 처리 및 영수증 발급은 Apple App Store / Google Play를 통해 이루어지며, 회사는 결제 카드 번호 등 결제 정보를 수집·저장하지 않습니다. 환불은 각 스토어의 환불 정책에 따릅니다.</p>
+
+  <h2>5. 개인정보의 보유·이용 기간</h2>
+  <p>회사는 별도의 개인 식별정보를 서버에 보관하지 않습니다. 기기 내부에 저장된 북마크·메모·온보딩·풀언락 상태 등은 앱 삭제 시 함께 삭제됩니다. 단, IAP 구매 이력은 스토어(Apple/Google)에 보관되며 앱 재설치 시 "이전 구매 복원"으로 활용됩니다.</p>
+
+  <h2>6. 제3자 제공</h2>
+  <p>회사는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 광고 송출에 필요한 식별자(AAID/IDFA)는 Google AdMob을 통해 처리되며, 이는 광고 송출 목적 외 용도로 사용되지 않습니다. 법령에 의거 수사기관의 적법한 요청이 있는 경우는 예외로 합니다.</p>
+
+  <h2>7. 이용자의 권리</h2>
+  <p>이용자는 다음 권리를 행사할 수 있습니다.</p>
+  <ul>
+    <li>시스템 설정에서 광고 ID 재설정 또는 추적 거부 (iOS: 설정 → 개인 정보 보호 → 추적 / Android: 설정 → Google → 광고)</li>
+    <li>앱 삭제로 기기 내 모든 로컬 데이터 즉시 삭제</li>
+    <li>IAP 환불 요청은 각 스토어를 통해 진행</li>
+    <li>그 외 권리 행사는 아래 연락처로 문의</li>
+  </ul>
+
+  <h2>8. 만 14세 미만 아동</h2>
+  <p>본 서비스는 한의사·한의대생 등 전문 사용자를 1차 대상으로 합니다. 만 14세 미만 아동도 이용 가능하나, 회사는 식별 가능한 개인정보를 수집하지 않으므로 별도의 법정대리인 동의 절차는 진행하지 않습니다.</p>
+
+  <h2>9. 콘텐츠 저작권</h2>
+  <p>본 서비스가 인용하는 1894년 한문 원문(황한의서사전회본 기준)은 저작권 보호 기간이 만료된 공유 저작물입니다. 본문에 표기된 현대 한국어 신번역은 회사가 1894 한문 원문에서 직접 새로 번역한 것으로 회사의 단독 저작물입니다. 본 서비스는 한국한의학연구원(KIOM)의 국역본을 사용하지 않으며, KIOM 국역본은 별도 라이선스(CC BY-NC-ND 4.0)로 한의학고전DB(mediclassics.kr)에서 공개됩니다.</p>
+
+  <h2>10. 글꼴 라이선스</h2>
+  <p>본 서비스는 RIDIBatang(© 리디주식회사) 글꼴을 임베드 사용합니다. 해당 글꼴은 상업 사용이 무료이나 변형·재배포가 금지된 라이선스로 제공됩니다.</p>
+
+  <h2>11. 개인정보 처리방침의 변경</h2>
+  <p>본 처리방침은 법령·서비스 변경에 따라 개정될 수 있으며, 변경사항은 본 페이지 게시로 즉시 효력이 발생합니다.</p>
+
+  <h2>12. 개인정보 보호 책임자</h2>
+  <p>Hasegi Inc.<br>
+  이메일: <a href="mailto:hasegi.cs@gmail.com">hasegi.cs@gmail.com</a></p>
+</body>
+</html>

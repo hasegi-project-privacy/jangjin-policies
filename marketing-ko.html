@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>장진요편 — 1894 송계 저 한의 임상 레퍼런스</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="1894년 송계 저 한의서 『장진요편』 145문을 현대 한의 진료기록부 양식으로 정리한 디지털 레퍼런스. 팔맥교회혈 8혈 + 별법 18문 + 한문 원문 접지 펼침.">
+  <style>
+    :root { --paper: #F2EAD8; --ink: #1B1614; --juSa: #B33A2A; --chimHyang: #6B4A2B; --paperLight: #F8F1E0; --paperDark: #E5D9BD; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Pretendard", sans-serif; max-width: 880px; margin: 0 auto; padding: 0 20px 60px; color: var(--ink); background: var(--paper); line-height: 1.7; }
+    .hero { text-align: center; padding: 64px 0 36px; border-bottom: 1px solid #C9C0B4; }
+    .hero .mark { display: inline-block; padding: 2px 10px; border: 1px solid var(--juSa); color: var(--juSa); font-size: 11px; letter-spacing: 4px; font-weight: 700; }
+    .hero h1 { font-size: 38px; margin: 18px 0 6px; letter-spacing: 6px; }
+    .hero .hanja { color: var(--juSa); font-size: 16px; letter-spacing: 8px; margin-bottom: 14px; }
+    .hero .tagline { color: var(--chimHyang); font-size: 14px; letter-spacing: 2px; }
+
+    section { padding: 36px 0; border-bottom: 1px solid #D9CDB1; }
+    h2 { font-size: 20px; letter-spacing: 3px; color: var(--ink); border-left: 3px solid var(--juSa); padding-left: 10px; margin-bottom: 14px; }
+    h2 small { color: var(--chimHyang); font-weight: normal; margin-left: 8px; font-size: 13px; letter-spacing: 1.5px; }
+    p { font-size: 15px; }
+
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 18px; }
+    .feature { background: var(--paperLight); border: 1px solid #C9C0B4; padding: 16px 18px; position: relative; }
+    .feature .badge { position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--juSa); }
+    .feature h3 { font-size: 15px; margin: 0 0 6px; letter-spacing: 2px; }
+    .feature p { font-size: 13px; color: var(--ink); opacity: 0.85; margin: 0; }
+
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin-top: 18px; }
+    .stat { background: var(--paperLight); border: 1px solid var(--juSa); padding: 14px 16px; }
+    .stat .k { font-size: 11px; color: var(--chimHyang); letter-spacing: 1.5px; font-weight: 700; }
+    .stat .v { font-size: 22px; color: var(--juSa); font-weight: 700; letter-spacing: 0.5px; margin-top: 2px; }
+
+    .price-card { background: var(--paperLight); border: 1px solid var(--juSa); padding: 22px; margin-top: 18px; }
+    .price-card .row { display: flex; justify-content: space-between; align-items: baseline; }
+    .price-card .price { font-size: 28px; color: var(--juSa); font-weight: 700; letter-spacing: 0.5px; }
+    .price-card .price small { font-size: 12px; color: var(--chimHyang); margin-left: 6px; letter-spacing: 1.5px; }
+    .price-card .free { font-size: 13px; color: var(--chimHyang); }
+    .price-card ul { font-size: 13px; margin: 12px 0 0; padding-left: 18px; }
+    .price-card li { margin: 4px 0; }
+
+    .links { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .links a { color: var(--juSa); border: 1px solid var(--juSa); padding: 8px 14px; font-size: 13px; text-decoration: none; letter-spacing: 1.5px; }
+    .links a:hover { background: var(--juSa); color: var(--paper); }
+
+    footer { margin-top: 40px; padding-top: 24px; border-top: 1px solid #C9C0B4; text-align: center; color: var(--chimHyang); font-size: 12px; letter-spacing: 1.5px; }
+    footer a { color: var(--juSa); }
+
+    .notice { background: #FFF6E6; border-left: 4px solid var(--juSa); padding: 12px 14px; margin: 24px 0 0; font-size: 13px; color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <span class="mark">一 八 九 四</span>
+    <h1>장진요편</h1>
+    <div class="hanja">藏 珍 要 編</div>
+    <p class="tagline">1894 송계 저 한의서, 145문 침법의 디지털 임상 레퍼런스</p>
+  </div>
+
+  <section>
+    <h2>책 소개 <small>書誌</small></h2>
+    <p>『장진요편(藏珍要編)』은 1894년 강양(현 경남 합천) 출신 송계(松溪)가 145개 병증을 팔맥교회혈 중심의 자침법으로 풀어낸 조선 말기 임상 침구 매뉴얼입니다. 의론은 《제중신편》·《동의보감》·《의학입문》, 경혈편은 《침구대성》에서 인용했습니다. 원본은 일본 야나기야 소레이 소장본만 남아 있는 희귀 사료입니다.</p>
+    <p>본 앱은 1894 한문 원문에서 직접 새로 번역한 한국어 신번역을, <strong>한의 진료기록부 양식</strong>의 8필드(주증·현증·변증·치법·자침·가감·교감·원문)로 재구성해 임상에서 5초 안에 처방을 찾을 수 있도록 설계되었습니다.</p>
+  </section>
+
+  <section>
+    <h2>주요 기능 <small>主要機能</small></h2>
+    <div class="feature-grid">
+      <div class="feature"><div class="badge"></div><h3>본문 145문</h3><p>장부중풍 → 복학까지 12부 분류. 각 항목은 8필드 진료기록부 양식.</p></div>
+      <div class="feature"><div class="badge"></div><h3>자침 4컬럼 표</h3><p>혈명·분촌·수기·호수의 정형화 표. 한 줄 길게 누르면 EMR 붙여넣기용 텍스트 복사.</p></div>
+      <div class="feature"><div class="badge"></div><h3>원문 접지 펼침</h3><p>임상 속도 보호. 하단의 접지 트리거를 탭하면 한지가 perspective로 펼쳐지며 1894 한문 + 교감 등장.</p></div>
+      <div class="feature"><div class="badge"></div><h3>혈명 크로스레퍼런스</h3><p>자침 표의 혈명을 탭하면 그 혈을 쓰는 본문·별법 전체 목록이 슬라이드업.</p></div>
+      <div class="feature"><div class="badge"></div><h3>팔맥교회혈 8혈</h3><p>4쌍 카드(공손↔내관, 후계↔신맥, 임읍↔외관, 열결↔조해) + 위치·자법·주치 상세.</p></div>
+      <div class="feature"><div class="badge"></div><h3>별법 18문</h3><p>본문에서 다루지 못한 추가 처방 18가지 — 체학·급관격·학슬풍·소아간기 등.</p></div>
+      <div class="feature"><div class="badge"></div><h3>북마크·메모</h3><p>자주 보는 처방 모아두기. 모든 데이터는 기기 내부에만 저장.</p></div>
+      <div class="feature"><div class="badge"></div><h3>통합 검색</h3><p>한글·한자·초성 동시 매칭. 자동완성 + bigram 점수 정렬.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>데이터 통계 <small>統計</small></h2>
+    <div class="stats">
+      <div class="stat"><div class="k">본문</div><div class="v">145문</div></div>
+      <div class="stat"><div class="k">팔맥교회혈</div><div class="v">8혈</div></div>
+      <div class="stat"><div class="k">별법</div><div class="v">18문</div></div>
+      <div class="stat"><div class="k">본문 자침</div><div class="v">543행</div></div>
+      <div class="stat"><div class="k">별법 처방</div><div class="v">44행</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>가격 <small>價格</small></h2>
+    <div class="price-card">
+      <div class="row">
+        <div class="price">₩9,900<small>1회 결제 · 영구</small></div>
+        <div class="free">무료 일부 + 광고</div>
+      </div>
+      <ul>
+        <li>풀언락: 본문 145문 전체 + 별법 18문 + 북마크/메모/폴더 + 광고 제거</li>
+        <li>무료: 서문·장부총론·범례 + 중풍문 7항 + 8 팔맥교회혈 전체 + 검색 + 광고</li>
+        <li>"이전 구매 복원"으로 기기 변경 시에도 재활성화</li>
+      </ul>
+    </div>
+    <div class="notice"><strong>광고 정책.</strong> 한문 원문 펼침 / 처방 복사 직후 5초 / 검색 입력 중 / 시네마틱 오프닝 중에는 어떤 광고도 표시되지 않습니다. 의료 의사결정 화면 보호를 위한 자체 가드 정책입니다.</div>
+  </section>
+
+  <section>
+    <h2>대상 사용자 <small>對象</small></h2>
+    <p>한의사 · 한의대생 · 침구학 연구자 · 한의학 고전 관심자. 본 앱은 학술·임상 참고 도구이며 의료 진단·처방·치료를 대신하지 않습니다. 실제 진료는 반드시 면허를 보유한 한의사·의사의 판단을 따르시기 바랍니다.</p>
+  </section>
+
+  <section>
+    <h2>저작권 <small>版權</small></h2>
+    <ul>
+      <li>1894 한문 원문 — 저작권 보호 기간 만료(공유 저작물)</li>
+      <li>현대 한국어 신번역·8필드 정형화·디자인 — Hasegi Inc. 단독 저작</li>
+      <li>RIDIBatang 글꼴 — © 리디주식회사 (상업 사용 무료, 변형/재배포 금지)</li>
+      <li>본 앱은 한국한의학연구원(KIOM) 국역본을 사용하지 않습니다. KIOM 국역본은 CC BY-NC-ND 4.0 라이선스로 한의학고전DB(mediclassics.kr)에서 별도 공개됩니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>운영 정보 <small>運營</small></h2>
+    <p><strong>Hasegi Inc.</strong> · 문의: <a href="mailto:hasegi.cs@gmail.com">hasegi.cs@gmail.com</a></p>
+    <div class="links">
+      <a href="terms-of-service-ko.html">이용약관</a>
+      <a href="privacy-policy-ko.html">개인정보처리방침</a>
+      <a href="terms-of-service-en.html">Terms (EN)</a>
+      <a href="privacy-policy-en.html">Privacy (EN)</a>
+    </div>
+  </section>
+
+  <footer>
+    一 八 九 四 · 二 〇 二 六 · 강양 후인 송계 적음
+  </footer>
+</body>
+</html>
