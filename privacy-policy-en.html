@@ -48,15 +48,15 @@
   <p>For free users, the Service may serve the following ad formats via Google AdMob:</p>
   <ul>
     <li>Banner ads (List, Search, Meridian, Bookmarks, Detail tabs — bottom)</li>
-    <li>Interstitial ads (after a configured number of tab transitions; suppressed for 5 seconds after any clinical action)</li>
-    <li>App-open ads (cold start and re-entry after 5+ minutes in background)</li>
-    <li>App-close ads (inside the exit dialog)</li>
+    <li>Interstitial ads (shown after every 5 tab transitions or every 3 returns from a detail screen, with a 60-second cooldown between impressions and a 5-second suppression window after prescription copy)</li>
+    <li>App-open ads (cold start and re-entry after 30+ seconds in background)</li>
+    <li>App-close ads (Android only — native ad format embedded inside the exit confirmation dialog)</li>
   </ul>
   <p><strong>Ad-free zones:</strong> No ads are shown while the classical Chinese original is unfolded, during the 5 seconds immediately after prescription copy, while search input is focused, or during the cinematic preface. These rules are enforced in the app via the <code>ad_guard.dart</code> guard.</p>
   <p>Google AdMob's data handling is described at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>. On iOS 14+, you may decline advertising-identifier use via the system App Tracking Transparency (ATT) prompt.</p>
 
   <h2>4. In-App Purchases (IAP)</h2>
-  <p>The Service offers a one-time full-unlock product (<code>com.hasegi.jangjin.full_unlock_v1</code>). Purchasing it permanently activates the full 145 disease entries, 18 supplementary methods, bookmarks / notes / folders, and removes all advertising. Payment processing and receipts are handled by Apple App Store / Google Play. We do not collect or store payment-card data. Refunds follow each store's policy.</p>
+  <p>The Service offers a one-time full-unlock product (<code>com.hasegi.jangjin.full_unlock_v1</code>). Free users can freely browse the full 145 disease entries (list and detail). Purchasing the full-unlock unlocks the otherwise locked Search, Meridian/Supplementary, and Bookmarks tabs (including the 18 supplementary methods, 8 confluence points, and bookmarks / notes / folders), and permanently removes all advertising. Payment processing and receipts are handled by Apple App Store / Google Play. We do not collect or store payment-card data. Refunds follow each store's policy.</p>
 
   <h2>5. Retention</h2>
   <p>We do not retain personally identifiable information on our servers. Bookmarks, notes, onboarding flag and unlock flag stored locally are removed when the app is uninstalled. IAP purchase history is retained by the store and used for the "Restore previous purchases" action upon reinstall.</p>
